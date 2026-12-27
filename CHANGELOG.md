@@ -1,5 +1,13 @@
 # Changes
 
+## 4.1 (27-12-2026)
+
+- Added Part 22, a table of links to each law. It uses the new India Code address, because the old links no longer open the laws
+- Checked the exact text of the main sections on India Code. Many points moved from [S] to [O]
+- Corrected: the penalty for leaking personal information (IT Act s.72A) needs intent, or knowledge that harm is likely
+- Added: the 2011 rules need a privacy policy for all personal information, and limit sharing of sensitive data
+- Added: penalties for wrong product details online, misleading advertisements, online money games, unlicensed food business, missing BIS marks and failure to report child abuse
+
 ## 4.0 (27-12-2026)
 
 **Corrected**

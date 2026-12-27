@@ -6,7 +6,7 @@ You built an app or a website, and perhaps AI wrote the code. This checklist hel
 
 **[Open the checklist](CHECKLIST.md)**
 
-> **Status:** version 4.0, 27-12-2026. A lawyer has not yet reviewed this version.
+> **Status:** version 4.1, 27-12-2026. A lawyer has not yet reviewed this version.
 
 ## How to use it
 
@@ -26,7 +26,7 @@ You do not need to be a company, a coder or a lawyer.
 | [C] | We did not check this. Check it before you rely on it |
 | No tag | Good practice. It is not a legal rule |
 
-We read many texts through an AI tool that summarises pages. Check the exact words at the source. The links are at the end of the checklist.
+We read the exact text of the main sections on India Code. We read many other texts through an AI tool that summarises pages. Check the exact words at the source. Part 22 of the checklist is a table of links to each law, mostly on India Code.
 
 ## Let your AI builder help
 

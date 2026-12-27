@@ -1,6 +1,6 @@
 # India: legal checklist for vibe-coded apps and websites
 
-**Version 4.0, 27-12-2026. A lawyer has not yet reviewed this version.**
+**Version 4.1, 27-12-2026. A lawyer has not yet reviewed this version.**
 
 This checklist is for a person who builds an app or a website and offers it to people in India. AI may have written the code, or not. You do not need to be a company, a coder or a lawyer.
 
@@ -18,7 +18,7 @@ This is general information. It is not legal advice. It does not know your produ
 | **[S]** | We read a secondary source: a law firm, a news site, or a copy of the text on another site. Check the original |
 | **[C]** | We did not check this. Check it before you rely on it |
 
-We read many texts through a tool that summarises pages. Check the exact words at the source before you act. Part 22 has the links.
+We read the exact text of the main sections on India Code, the Government's database of laws. We read many other texts through a tool that summarises pages. Check the exact words at the source before you act. **Part 22 is a table of links to each law.** Part 23 lists the other sources.
 
 Dates are DD-MM-YYYY. Penalties are the maximum. 1 lakh is 100,000. 1 crore is 10 million.
 
@@ -76,7 +76,7 @@ Do these checks first, also for a small free app. If a check fails, fix it befor
 
 - [ ] You can launch as an individual. You are then **personally** answerable for debts and claims
 - [ ] The data protection law also covers individuals. It leaves out only a person's own personal or household use (DPDP Act ss.2, 3) [O]
-- [ ] The 2011 sensitive-data rules cover a sole proprietorship that does commercial or professional work (IT Act s.43A) [S]
+- [ ] The 2011 sensitive-data rules cover a sole proprietorship that does commercial or professional work (IT Act s.43A) [O]
 - [ ] CERT-In says that its Directions do not cover individual citizens. They do cover a sole proprietorship that does commercial or professional work (FAQs 7 and 25) [O]
 - [ ] The E-Commerce Rules leave out a person who acts in a personal capacity, outside any regular business (rule 2) [O]. If you sell regularly, assume that the rules apply
 - [ ] The Government can free some startups from some DPDP duties. There, "startup" means a private company, a partnership firm or an LLP. It does not mean a person alone (s.17(3)) [O]. Do not rely on this before a notice names your class
@@ -90,7 +90,7 @@ Do these checks first, also for a small free app. If a check fails, fix it befor
 - [ ] A company must print its **name, registered office address and CIN** on business letters, billheads, notices and other official publications. It must also print its phone number, and its email and website if it has them (Companies Act s.12(3)(c)) [O]. The section does not name websites. The safe practice is to show the same details on the site and invoices
 - [ ] The penalty is ₹1,000 a day, up to ₹1 lakh, for the company and each officer in default (s.12(8)) [O]
 - [ ] An LLP must put its name, registered office address, registration number and a statement that it is **registered with limited liability** on invoices, letters and publications (LLP Act s.21) [O]. The penalty is ₹10,000 [O]
-- [ ] A company must file its accounts within **30 days** of the annual general meeting (s.137) and its annual return within **60 days** (s.92) [O]. A One Person Company has a different date for the accounts
+- [ ] A company must file its accounts within **30 days** of the annual general meeting (s.137) and its annual return within **60 days** (s.92) [O]. A One Person Company must file its accounts within 180 days from the end of the financial year (s.137) [O]
 - [ ] From 31-03-2026, directors do KYC **once every three years**, not every year. A director who is up to date has a next due date of 30-06-2028 [O]
 - [ ] A private company must not invite the public to invest through its website. It can raise money only by rights issue, bonus issue or private placement (s.23) [O]. A private placement goes to named people, with no public advertisement. The penalty can reach ₹2 crore or the amount raised, whichever is lower (s.42) [O]
 - [ ] A company's accounting software must keep an edit log, from 01-04-2023 [S]. If you sell accounting software, build this in
@@ -101,7 +101,7 @@ Do these checks first, also for a small free app. If a check fails, fix it befor
 **Show**
 
 - [ ] Legal name, address, CIN or LLPIN, email and phone
-- [ ] GSTIN, if you are registered. The rule asks for it on the name board at the entry of each place of business (CGST Rules, rule 18) [S]. It does not clearly cover websites. The safe practice is to show it online
+- [ ] GSTIN, if you are registered. The rule asks for it on the name board at the entry of each place of business (CGST Rules, rule 18) [O]. It does not clearly cover websites. The safe practice is to show it online
 - [ ] Terms and Privacy Policy, easy to find
 - [ ] A complaint contact, with a name and hours
 - [ ] The full price with taxes and all fees, before payment
@@ -112,9 +112,9 @@ Do these checks first, also for a small free app. If a check fails, fix it befor
 
 **Do not say or show**
 
-- [ ] "Best", "No. 1", "guaranteed" or "100% safe" without proof
+- [ ] "Best", "No. 1", "guaranteed" or "100% safe" without proof. The penalty for a misleading advertisement can reach ₹10 lakh, and ₹50 lakh for a repeat (Consumer Protection Act s.21) [O]
 - [ ] "Compliant with DPDP", "ISO certified" or "Government approved", unless it is true and current
-- [ ] The State Emblem of India in a business. The penalty can be prison of six months to two years (State Emblem Act 2005, ss.4, 7) [O]
+- [ ] The State Emblem of India in a business. The penalty for wrongful gain is prison of six months to two years, and a fine (State Emblem Act 2005, ss.4, 7) [O]
 - [ ] The name or logo of another company without permission
 - [ ] Fake reviews. A seller must not pose as a consumer and post reviews (E-Commerce Rules, rule 6) [O]
 - [ ] A customer's name, logo or story without written consent
@@ -125,16 +125,18 @@ Do these checks first, also for a small free app. If a check fails, fix it befor
 
 ### 5A. The rules that apply now: IT Act and SPDI Rules 2011
 
-These rules bind a "body corporate". That means a company, a firm, a sole proprietorship or another association that does commercial or professional work (IT Act s.43A) [S]. They apply until the DPDP Act removes s.43A, on about 13-05-2027 [S].
+These rules bind a "body corporate". That means a company, a firm, a sole proprietorship or another association that does commercial or professional work (IT Act s.43A) [O]. The DPDP Act removes s.43A (s.44(2)) [O]. That happens on about 13-05-2027 [S].
 
-They protect **sensitive personal data**: passwords, bank and card details, physical or mental health, sexual orientation, medical records and biometrics (rule 3) [S].
+They protect **sensitive personal data**: passwords, bank and card details, physical or mental health, sexual orientation, medical records and biometrics (rule 3) [O].
 
-- [ ] The site must have a privacy policy (rule 4) [S]
-- [ ] You must get written consent, for example by email, before you collect sensitive data. The consent must cover the purpose (rule 5(1)) [S]
-- [ ] The user must have a choice not to give the data, and can withdraw consent in writing (rule 5(7)) [S]
-- [ ] You must publish the name and contact of a **Grievance Officer** on the site. The officer must resolve a complaint within **one month** (rule 5(9)) [S]
-- [ ] You must keep reasonable security. If you are negligent and someone loses by it, you must pay compensation (s.43A) [S]
-- [ ] A service provider must not disclose personal information in breach of a contract or without consent. The penalty can reach ₹25 lakh (s.72A, as changed in 2023) [O]
+- [ ] The site must have a privacy policy. It must cover all personal information, not only sensitive data. It must say what you collect, why, whom you share it with and how you keep it secure (rule 4) [O]
+- [ ] You must get written consent, for example by email, before you collect sensitive data. The consent must cover the purpose (rule 5(1)) [O]
+- [ ] The user must have a choice not to give the data, and can withdraw consent in writing (rule 5(7)) [O]
+- [ ] You must let the user review their data and correct it (rule 5(6)) [O]
+- [ ] You must have the user's permission before you give sensitive data to a third party, unless the contract allows it or a law requires it (rule 6) [O]
+- [ ] You must publish the name and contact of a **Grievance Officer** on the site. The officer must resolve a complaint within **one month** (rule 5(9)) [O]
+- [ ] You must keep reasonable security. If you are negligent and someone loses by it, you must pay compensation (s.43A) [O]
+- [ ] A service provider must not disclose a person's information without consent, or in breach of a contract, when it means to cause wrongful loss or gain or knows that this is likely. The penalty can reach ₹25 lakh (s.72A, as changed in 2023) [O]
 
 ### 5B. The new law: DPDP Act 2023 and DPDP Rules 2025
 
@@ -179,18 +181,19 @@ These rules apply if you host or pass on content for other people. The law calls
 - [ ] You must keep removed content and its records for **180 days**. You must keep registration data for 180 days after an account closes (rule 3(1)(g), (h)) [O]
 - [ ] You must give information or help to an authorised agency within **72 hours** of a written order (rule 3(1)(j)) [O]
 - [ ] **AI-made media**: if your tool makes or changes realistic audio, images or video, you must label the result clearly. You must add a permanent marker or metadata where it is technically possible. No one may remove the label (rule 3(3)) [O]. Routine editing in good faith is outside this rule [O]
-- [ ] The law protects you for users' content only if you follow these duties and act quickly on a valid notice (IT Act s.79) [S]
+- [ ] The law protects you for users' content only if you follow these duties and act quickly on a valid notice (IT Act s.79) [O]
 
 **Child sexual abuse material**
 
-- [ ] You must report it to the Special Juvenile Police Unit or the local police. A report to a foreign body such as NCMEC is not enough. An intermediary that does not follow the POCSO Act can lose its legal protection (Supreme Court, 23-09-2024 and 15-10-2026) [S]
+- [ ] Any person who knows of an offence under the POCSO Act must report it to the Special Juvenile Police Unit or the local police (POCSO Act s.19) [O]. A person who does not report can face up to six months in prison, a fine, or both (s.21) [O]
+- [ ] A report to a foreign body such as NCMEC is not enough. An intermediary that does not follow the POCSO Act can lose its legal protection (Supreme Court, 23-09-2024 and 15-10-2026) [S]
 - [ ] The order of 15-10-2026 also asks platforms for a separate report button, a trained officer for these complaints, and a report within **two hours** after they remove new material [S]. Some of these steps wait for Government action, and the start date is not clear to us. Read the order if you host user content
 - [ ] In the same order the Court did not support a blanket ban on children using social media [S]. Some States have proposed age limits [S]. Watch for changes
 
 **Large platforms and chat apps**
 
 - [ ] A social media platform with **50 lakh registered users in India** has more duties. It must have a chief compliance officer, a contact for police round the clock, a grievance officer who lives in India, and a monthly report [O]
-- [ ] Any service that uses phone numbers to identify users can come under the Telecom Cyber Security Rules, as changed on 22-10-2025. The Government can order it to stop using a number, or to check numbers on a Government platform [S]
+- [ ] Any service that uses phone numbers to identify users can come under the Telecom Cyber Security Rules, as changed on 22-10-2025. The Government can order it to stop using a number, or to check numbers on a Government platform (rules 5 and 7A) [O]
 - [ ] The telecom department ordered named chat apps, such as WhatsApp, Telegram and Signal, to work only with the user's active SIM. The date is 31-12-2026, with a phased change for existing users [S]. If you build a chat app that uses phone numbers, ask a lawyer if this reaches you
 
 **Not final yet**
@@ -240,10 +243,11 @@ The scan of the Gazette copy is unclear in places. The start date comes from two
 
 - [ ] A listing of packaged goods must show the maker, packer or importer, the country of origin for imports, the common name, the quantity, the MRP and the consumer care details. The month and year of making can be left off the listing (Legal Metrology Packaged Commodities Rules, rule 6(10)) [S]
 - [ ] A marketplace that only hosts the seller's details is not answerable for errors in them, if it meets the conditions in the rule [S]. If you sell on your own site, you are answerable
+- [ ] The penalty for selling goods that do not match these declarations covers e-commerce platforms by name. The first time brings an improvement notice. The second can cost ₹5 lakh, and later ones ₹25 lakh to ₹50 lakh (Legal Metrology Act s.36) [O]. This change applies from 01-05-2026 [S]
 - [ ] A site that sells imported goods must have a **country-of-origin filter** that users can search and sort, from 01-07-2027. The first date was 01-07-2026 (rule 6(10A), G.S.R. 312(E)) [S]
-- [ ] **Food**: a platform must not list a seller without a valid FSSAI licence or registration. Food must have 30% of its shelf life left, or 45 days, at delivery (FSSAI advisory, 03-12-2024) [O]
-- [ ] **Electronics**: many items, such as phones, chargers, power banks, laptops and smart watches, are under compulsory BIS registration [O]. **Toys** need BIS certification, and the consumer regulator has fined sellers for this [S]
-- [ ] **Medicines**: no special law for online pharmacies is in force, and the 2018 draft was never made final. The ordinary drug-licence rules apply, and courts have stopped online sales in the past [S]. Take legal advice before you launch
+- [ ] **Food**: a platform must not list a seller without a valid FSSAI licence or registration. Food must have 30% of its shelf life left, or 45 days, at delivery (FSSAI advisory, 03-12-2024) [O]. A food business without a licence can pay up to ₹10 lakh (Food Safety and Standards Act s.63) [O]
+- [ ] **Electronics**: many items, such as phones, chargers, power banks, laptops and smart watches, are under compulsory BIS registration [O]. **Toys** for children up to 14 must carry the ISI mark [O]. Sale without a required mark can mean prison of up to two years, or a fine of at least ₹2 lakh (BIS Act ss.17, 29) [O]
+- [ ] **Medicines**: no special law for online pharmacies is in force, and the 2018 draft was never made final. A sale of medicine needs a licence (Drugs and Cosmetics Act s.18(c)) [O]. Courts have stopped online sales in the past [S]. Take legal advice before you launch
 - [ ] Cosmetics can need a licence or an import registration [C]
 
 ### Subscriptions
@@ -276,7 +280,7 @@ The 13 types are false urgency, basket sneaking, confirm shaming, forced action,
 ### GST
 
 - [ ] **Services**: you must register when turnover crosses ₹20 lakh a year. The limit is ₹10 lakh in Manipur, Mizoram, Nagaland and Tripura (CGST Act s.22) [O]
-- [ ] Selling **services** to another State does not by itself force registration below that limit (Notification 10/2017, Integrated Tax) [S]
+- [ ] Selling **services** to another State does not by itself force registration below that limit (Notification 10/2017, Integrated Tax) [O]
 - [ ] **Goods only, inside one State**: the limit is ₹40 lakh. It does not apply in ten States and Union territories, including Telangana, Uttarakhand and Puducherry, or to a few goods such as ice cream and tobacco (Notification 10/2019, Central Tax) [O]
 - [ ] **Goods to another State**: you must register from the first sale (s.24) [O]. There are some exceptions
 - [ ] **Goods on a marketplace**: a small seller can skip registration if they sell in one State only, make no sale to another State, stay below the limit, and first take an enrolment number on the GST portal (Notification 34/2023, Central Tax) [O]
@@ -293,10 +297,10 @@ The 13 types are false urgency, basket sneaking, confirm shaming, forced action,
 
 ### Licensed fields
 
-- [ ] **Online money games are banned.** The Online Gaming Rules 2026 began on 01-05-2026 [O]. Check each contest, reward or game with a stake
+- [ ] **Online money games are banned.** A person who offers one can face up to three years in prison, a fine of up to ₹1 crore, or both (Online Gaming Act 2025, ss.5, 9) [O]. The Rules of 2026 began on 01-05-2026 [O]. Check each contest, reward or game with a stake
 - [ ] An e-sport must be registered. A social game needs registration only if the Government says so [O]
 - [ ] **Lending**: only banks, NBFCs and other listed lenders can lend. Loan money and repayments must move directly between the accounts of the lender and the borrower, with few exceptions. A loan app must not read contacts or call logs [O]. For banks these rules are now in the RBI Credit Facilities Directions [O]
-- [ ] **Investment advice** needs SEBI registration, and **insurance** business needs IRDAI registration [S]
+- [ ] **Investment advice** needs SEBI registration (SEBI Investment Advisers Regulations 2013, reg. 3) [O]. **Insurance** business needs registration with the insurance regulator (Insurance Act s.3) [O]
 - [ ] **Crypto services** must register with FIU-IND. The duty depends on the activity, so it also covers a service run from abroad [O]
 
 ## 10. Who owns the code and content
@@ -307,7 +311,7 @@ The 13 types are false urgency, basket sneaking, confirm shaming, forced action,
 - [ ] Work made mostly by AI may have weak copyright or none. The question is open in India [S]. Keep a record of the human design and edits. Do not promise customers exclusive ownership
 - [ ] Scan open-source licences at each release. Some, such as GPL and AGPL, can require you to share your code
 - [ ] Keep proof of licence for fonts, icons, images and datasets
-- [ ] Search and file your trademark. You must not use ® before registration. The penalty is 0.5% of turnover or ₹5 lakh, whichever is lower (Trade Marks Act s.107) [S]
+- [ ] Search and file your trademark. You must not use ® before registration. The penalty is 0.5% of turnover or ₹5 lakh, whichever is lower (Trade Marks Act s.107) [O]
 
 ## 11. Team access and guests
 
@@ -398,8 +402,8 @@ We compared this part with the OWASP Top 10 (2025), a well-known list of web sec
 
 For products used by advocates, doctors, accountants and others with a duty of secrecy.
 
-- [ ] **Advocates** must not disclose a client's communications, the contents of documents learned in the work, or their advice, without the client's express consent. The duty continues after the work ends. It extends to clerks and employees (Bharatiya Sakshya Adhiniyam 2023, s.132) [S]
-- [ ] There are limits. The protection does not cover communications for an illegal purpose [S]. The Supreme Court (31-10-2025) said that it does not stop a court from ordering **documents** held by the advocate to be produced [S]
+- [ ] **Advocates** must not disclose a client's communications, the contents of documents learned in the work, or their advice, without the client's express consent. The duty continues after the work ends. It extends to clerks and employees (Bharatiya Sakshya Adhiniyam 2023, s.132) [O]
+- [ ] There are limits. The protection does not cover communications for an illegal purpose, or a crime or fraud that the advocate sees during the work (same section) [O]. The Supreme Court (31-10-2025) said that it does not stop a court from ordering **documents** held by the advocate to be produced [S]
 - [ ] A phone or computer of an advocate must be produced only before the court. It is opened only with the advocate and the party present, and other clients' data must be protected (same judgment) [S]
 - [ ] It is not settled if the protection covers a software or AI vendor. Cover it by contract: secrecy, limited staff access, no training on the data, and prompt notice of any demand for data
 - [ ] Tell the professional which vendors, including AI vendors, can receive client papers. They can then decide if they need client consent
@@ -415,7 +419,7 @@ For products used by advocates, doctors, accountants and others with a duty of s
 
 - [ ] Read and save a dated copy of each site's terms, copyright policy and robots file. They differ from site to site
 - [ ] Prefer an official API, a data feed or written permission
-- [ ] **Permission**: a person who accesses a computer, or copies data from it, without the owner's permission can have to pay compensation (IT Act s.43). If it is done dishonestly or by fraud, the penalty can be three years in prison, a fine of ₹5 lakh, or both (s.66) [S]
+- [ ] **Permission**: a person who accesses a computer, or copies data from it, without the owner's permission can have to pay compensation (IT Act s.43). If it is done dishonestly or by fraud, the penalty can be three years in prison, a fine of ₹5 lakh, or both (s.66) [O]
 - [ ] **Captcha**: software that solves it gets round a control that the owner put there. We found no ruling that settles this. Take legal advice first
 - [ ] **IP changes or a VPN to avoid a block** make the risk worse, because they show that you knew of the limit. Do not do this without legal advice
 - [ ] Keep requests slow. Stop when the site asks you to, or when it is under strain
@@ -429,7 +433,7 @@ For products used by advocates, doctors, accountants and others with a duty of s
 
 | Field | Look at |
 |---|---|
-| Legal | An advocate must not advertise or solicit work (Bar Council rule 36). An advocate's website can carry only name, contact, enrolment details, qualifications and areas of practice, with a signed declaration that they are true [S]. An advocate must not personally run a business or be a managing director. They can be a director with no executive duties, or a sleeping partner if the State Bar Council agrees (rules 47, 48, quoted by the Supreme Court in 2018) [O]. Do not present software as a law firm |
+| Legal | An advocate must not advertise or solicit work (Bar Council rule 36). An advocate's website can carry only name, contact, enrolment details, qualifications and areas of practice, with a signed declaration that they are true. The advocate must inform the Bar Council of India, and any extra content is a breach (rule 36 and its Schedule) [O]. An advocate must not personally run a business or be a managing director. They can be a director with no executive duties, or a sleeping partner if the State Bar Council agrees (rules 47, 48) [O]. Do not present software as a law firm |
 | Legal AI | It is misconduct for an advocate to cite AI-made judgments without checking them (Supreme Court, *Pooja Ramesh Singh v J&K Bank*, 02-07-2026, para 7). The Court asked the Bar Council to set up a committee on discipline for this [S]. Draft Supreme Court rules of June 2026 would make advocates declare AI use. They were not final on 03-12-2026 [S] |
 | Health | **AI must not counsel patients or prescribe.** Platforms must check and list each doctor's registration (Telemedicine Guidelines 2020) [O]. Software with a medical purpose can need a medical-device licence. General wellness apps and data-management software are outside the guidance of July 2026 [S] |
 | Payments | Payment data must be stored only in India, with limits for cross-border payments. This binds RBI-authorised operators and the vendors that they use [O]. Regulated firms must also check identity (KYC) [C]. See Part 9 |
@@ -514,7 +518,101 @@ A policy that promises what the product cannot do is worse than a modest one. Te
 - **Dates to watch:** E-Commerce Rules on 01-01-2027. Name-search appeals in the Delhi High Court on 18-01-2027. SEBI accessibility audit on 31-01-2027. Main DPDP duties about 13-05-2027. Country-of-origin filter on 01-07-2027
 - **Drafts and Bills to watch:** AI labels and MeitY advisories, accessibility rules, AI in courts, Corporate Laws Bill, GST Bills, child-safety directions of the Supreme Court
 
-## 22. Sources read by 27-12-2026
+## 22. Table of laws: where to read each one
+
+The links in the first two tables go to **[India Code](https://indiacode.gov.in/)**, the Government's database of laws. India Code has moved to a new address, so its old links no longer open the law. We checked each India Code link below on 27-12-2026.
+
+India Code does not have every rule, direction or guideline. The third table gives the best source that we found for those, and says when it is not official.
+
+### Acts on India Code
+
+| Act | Used in Part |
+|---|---|
+| [Digital Personal Data Protection Act, 2023](https://indiacode.gov.in/handle/123456789/496508) | 5 |
+| [Information Technology Act, 2000](https://indiacode.gov.in/handle/123456789/496511) | 5, 6, 7, 15 |
+| [Consumer Protection Act, 2019](https://indiacode.gov.in/handle/123456789/496115) | 4, 8 |
+| [Companies Act, 2013](https://indiacode.gov.in/handle/123456789/496128) | 3 |
+| [Limited Liability Partnership Act, 2008](https://indiacode.gov.in/handle/123456789/496127) | 3 |
+| [Central Goods and Services Tax Act, 2017](https://indiacode.gov.in/handle/123456789/496310) | 9 |
+| [Integrated Goods and Services Tax Act, 2017](https://indiacode.gov.in/handle/123456789/496312) | 9 |
+| [Copyright Act, 1957](https://indiacode.gov.in/handle/123456789/496733) | 10 |
+| [Trade Marks Act, 1999](https://indiacode.gov.in/handle/123456789/495962) | 10 |
+| [State Emblem of India (Prohibition of Improper Use) Act, 2005](https://indiacode.gov.in/handle/123456789/496631) | 4 |
+| [Bharatiya Sakshya Adhiniyam, 2023](https://indiacode.gov.in/handle/123456789/496549) | 14 |
+| [Protection of Children from Sexual Offences (POCSO) Act, 2012](https://indiacode.gov.in/handle/123456789/496004) | 6 |
+| [Rights of Persons with Disabilities Act, 2016](https://indiacode.gov.in/handle/123456789/496164) | 16 |
+| [Legal Metrology Act, 2009](https://indiacode.gov.in/handle/123456789/496114) | 8 |
+| [Food Safety and Standards Act, 2006](https://indiacode.gov.in/handle/123456789/496383) | 8 |
+| [Bureau of Indian Standards Act, 2016](https://indiacode.gov.in/handle/123456789/496116) | 8 |
+| [Drugs and Cosmetics Act, 1940](https://indiacode.gov.in/handle/123456789/495988) | 8 |
+| [Promotion and Regulation of Online Gaming Act, 2025](https://indiacode.gov.in/handle/123456789/496509) | 9 |
+| [Foreign Exchange Management Act, 1999](https://indiacode.gov.in/handle/123456789/496326) | 9 |
+| [Payment and Settlement Systems Act, 2007](https://indiacode.gov.in/handle/123456789/496316) | 8, 9 |
+| [Reserve Bank of India Act, 1934](https://indiacode.gov.in/handle/123456789/496319) | 9 |
+| [Securities and Exchange Board of India Act, 1992](https://indiacode.gov.in/handle/123456789/496232) | 9 |
+| [Insurance Act, 1938](https://indiacode.gov.in/handle/123456789/496320) | 9 |
+| [Prevention of Money-Laundering Act, 2002](https://indiacode.gov.in/handle/123456789/496293) | 9 |
+| [Telecommunications Act, 2023](https://indiacode.gov.in/handle/123456789/496373) | 6 |
+| [Telecom Regulatory Authority of India Act, 1997](https://indiacode.gov.in/handle/123456789/496372) | 16 |
+| [Aadhaar Act, 2016](https://indiacode.gov.in/handle/123456789/496376) | 16 |
+| [Advocates Act, 1961](https://indiacode.gov.in/handle/123456789/496491) | 16 |
+| [Code on Wages, 2019](https://indiacode.gov.in/handle/123456789/496699) | 16 |
+| [Industrial Relations Code, 2020](https://indiacode.gov.in/handle/123456789/496702) | 16 |
+| [Code on Social Security, 2020](https://indiacode.gov.in/handle/123456789/496700) | 16 |
+| [Occupational Safety, Health and Working Conditions Code, 2020](https://indiacode.gov.in/handle/123456789/496701) | 16 |
+| [Sexual Harassment of Women at Workplace Act, 2013](https://indiacode.gov.in/handle/123456789/496008) | 16 |
+| [Indian Stamp Act, 1899](https://indiacode.gov.in/handle/123456789/496294) | 20 |
+| [Jan Vishwas (Amendment of Provisions) Act, 2023](https://indiacode.gov.in/handle/123456789/616939) | 5, 7, 10 |
+| [Jan Vishwas (Amendment of Provisions) Act, 2026](https://indiacode.gov.in/handle/123456789/616882) | 8 |
+
+### Rules and Regulations on India Code
+
+| Rule or Regulation | Used in Part | Note |
+|---|---|---|
+| [Digital Personal Data Protection Rules, 2025](https://indiacode.gov.in/handle/123456789/510190) | 5 |  |
+| [Corrections to the DPDP Rules](https://indiacode.gov.in/handle/123456789/510192) | 5 |  |
+| [IT (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021](https://indiacode.gov.in/handle/123456789/621191) | 6 | Updated to 10-02-2026 |
+| [IT (Reasonable Security Practices and Sensitive Personal Data) Rules, 2011](https://indiacode.gov.in/handle/123456789/510187) | 5 |  |
+| [Telecommunications (Telecom Cyber Security) Rules, 2024](https://indiacode.gov.in/handle/123456789/510058) | 6 | Includes the changes of 22-10-2025 |
+| [Promotion and Regulation of Online Gaming Rules, 2026](https://indiacode.gov.in/handle/123456789/621189) | 9 |  |
+| [Companies (Accounts) Rules, 2014](https://indiacode.gov.in/handle/123456789/508707) | 3 | Original text. The edit-log rule came later |
+| [Companies (Appointment and Qualification of Directors) Rules, 2014](https://indiacode.gov.in/handle/123456789/508708) | 3 | Original text. The three-year KYC rule came later |
+| [Central Goods and Services Tax Rules, 2017](https://indiacode.gov.in/handle/123456789/551138) | 4, 9 | The copy may not have the latest changes |
+| [Legal Metrology (Packaged Commodities) Rules, 2011](https://indiacode.gov.in/handle/123456789/508483) | 8 | Original text. It does not have the online-listing rules. See the next table |
+| [Telecom Commercial Communications Customer Preference Regulations, 2018](https://indiacode.gov.in/handle/123456789/507047) | 16 | Original text. See the next table |
+| [Aadhaar (Authentication and Offline Verification) Regulations, 2021](https://indiacode.gov.in/handle/123456789/507089) | 16 | As changed in December 2025 |
+| [SEBI (Investment Advisers) Regulations, 2013](https://indiacode.gov.in/handle/123456789/506453) | 9 | The copy may not have the latest changes |
+| [Rights of Persons with Disabilities Rules, 2017](https://indiacode.gov.in/handle/123456789/509106) | 16 | Original text |
+| [Medical Devices Rules, 2017](https://indiacode.gov.in/handle/123456789/507628) | 16 |  |
+| [Drugs Rules, 1945](https://indiacode.gov.in/handle/123456789/507619) | 8 | Listed as Drugs and Cosmetics Rules, 1945 |
+| [Bar Council of India Rules, Parts V to IX](https://indiacode.gov.in/handle/123456789/510161) | 16 | Has rule 36 and rules 47 to 52. The copy may not have the latest changes |
+| [GST notification 10/2017, Integrated Tax](https://indiacode.gov.in/handle/123456789/501212) | 9 | Original text |
+
+### Not on India Code, or not up to date there
+
+We searched India Code by title and did not find these, or found only an older text.
+
+| Law, rule or direction | Where to read it | Used in Part | Note |
+|---|---|---|---|
+| Income-tax Act, 2025 | [Income Tax Department](https://www.incometaxindia.gov.in/income-tax-act-2025) | 9 | India Code sends readers to this site for direct tax laws |
+| Consumer Protection (E-Commerce) Rules, 2020 | [Department of Consumer Affairs](https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf) | 8 |  |
+| E-Commerce (Amendment) Rules, 2026 | [Department of Consumer Affairs](https://consumeraffairs.gov.in/public/upload/files/E%20Commerce%20Amendment%20Rules%202026_1789127949.pdf) | 8 | Starts on 01-01-2027 |
+| Guidelines on dark patterns 2023, misleading advertisements 2022 and coaching 2024 | [Central Consumer Protection Authority](https://www.ccpa.doca.gov.in/guidelines.php) | 4, 8, 16 |  |
+| Legal Metrology listing rule 6(10) and origin filter | [Khaitan & Co copy of the Rules](https://www.khaitanco.com/sites/default/files/2026-03/Legal%20Metrology%20%28Packaged%20Commodities%29%20Rules%202011.pdf) and [copy of G.S.R. 312(E)](https://worldtradescanner.com/DCA%20Notification%20GSR%20312(E)%20dated%2027%20April,%202026.htm) | 8 | **Not official.** We did not find an updated official copy |
+| CERT-In Directions, 28-04-2022 | [CERT-In](https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf) | 7 |  |
+| RBI e-mandate Directions, 2026 | [RBI](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374) | 8 |  |
+| RBI payment aggregator Directions, 2025 | [RBI](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12896) | 9 |  |
+| RBI card Directions, 2026 | [RBI](https://www.rbi.org.in/scripts/BS_ViewMasterDirections.aspx?id=13760) | 9 |  |
+| RBI Digital Lending Directions, 2025, and Credit Facilities Directions | [RBI, digital lending](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12848) and [RBI, credit facilities](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13156&amp=&Mode=0) | 9 |  |
+| FEMA export and import Regulations, 2026 | [RBI](https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NRAR23R16012026C1272B8B66944ED5A53741840B973363.PDF) | 9 |  |
+| GST notifications 10/2019 and 34/2023, Central Tax | [10/2019](https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-10-central-tax-english-2019.pdf) and [34/2023](https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-34-2023.pdf), GST Council | 9 |  |
+| TRAI message Regulations, updated to 2026 | [TRAI](https://trai.gov.in/sites/default/files/2026-11/CR_10112026.pdf) | 16 |  |
+| Social Security (Central) Rules, 2026 | [Gazette of India](https://egazette.gov.in/WriteReadData/2026/272366.pdf) | 16 |  |
+| POCSO Rules, 2020, rule 11 | [Indian Kanoon copy](https://future.indiankanoon.org/doc/95492435/) | 6 | **Not official.** India Code has only the older Rules of 2012 |
+| Toys (Quality Control) Order, 2020 | [BIS explanation](https://www.services.bis.gov.in/php/BIS_2.0/BISBlog/toys-quality-control-order/) | 8 | An official explanation, not the text |
+| Telemedicine Practice Guidelines, 2020 | [Ministry of Health](https://covid19dashboard.mohfw.gov.in/pdf/Telemedicine.pdf) | 16 |  |
+
+## 23. Other sources read by 27-12-2026
 
 **Official**
 
@@ -533,10 +631,8 @@ A policy that promises what the product cannot do is worse than a modest one. Te
 - App stores: [Google Play account deletion](https://support.google.com/googleplay/android-developer/answer/13327111?hl=en), [Apple review guidelines](https://developer.apple.com/support/downloads/terms/app-review-guidelines/App-Review-Guidelines-English-UK.pdf) and [Chrome Web Store policies](https://developer.chrome.com/docs/webstore/program-policies/policies)
 - Security: [Supabase, securing your data](https://supabase.com/docs/guides/database/secure-data) and [OWASP, broken access control](https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/)
 - [European Commission: who the GDPR applies to](https://commission.europa.eu/law/law-topic/data-protection/rules-business-and-organisations/application-gdpr/who-does-data-protection-law-apply_en)
-- [State Emblem Act 2005](https://indiacode.nic.in/bitstream/123456789/2038/5/A2005-50.pdf) and [Stamp Act 1899](https://indiacode.nic.in/bitstream/123456789/14645/1/a1899-2.pdf)
 - [Supreme Court, 25-09-2018, quoting Bar Council Rules 47 to 52](https://api.sci.gov.in/supremecourt/2018/4452/4452_2018_Judgement_25-Sep-2018.pdf)
 - [Telemedicine Guidelines 2020](https://covid19dashboard.mohfw.gov.in/pdf/Telemedicine.pdf), [TRAI message rules](https://trai.gov.in/sites/default/files/2026-11/CR_10112026.pdf), [Aadhaar offline rules](https://uidai.gov.in/images/The_Aadhaar_Authentication_and_Offline_Verifications_Regulations_2021-_Clean_copy-30122025.pdf) and [workplace harassment Act](https://delhipolice.gov.in/doc/POSH/POSH_ActRulesSO.pdf)
-- [Copyright Act 1957](https://www.indiacode.nic.in/indiacode/bitstream/123456789/1367/1/A195714.pdf)
 - [Income Tax Department: TDS under the 2025 Act](https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20tds%20compliance-faq)
 - GST notifications: [10/2019, goods limit](https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-10-central-tax-english-2019.pdf) and [34/2023, small sellers on marketplaces](https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-34-2023.pdf)
 - [RBI Credit Facilities Directions for commercial banks](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13156&amp=&Mode=0)
@@ -553,15 +649,15 @@ A policy that promises what the product cannot do is worse than a modest one. Te
 
 - [DPDP timeline tracker](https://dpdprules.org/timeline)
 - [Order that corrects DPDP Act ss.9 and 10](https://www.legal500.com/intelligence/india/privacy/dpdp-(removal-of-difficulties)-order-2026-what-changes-in-sections-9-and-10-of-the-dpdp-act) and [plan for a shorter DPDP period](https://dpdprules.org/blog/dpdp-18-months-to-12-months-proposal)
-- [SPDI Rules 2011, PRS copy](https://PRSINDIA.org/files/bills_acts/bills_parliament/2011/IT_Rules_2011.pdf) and [when they end, Taxmann](https://www.taxmann.com/post/blog/spdi-rules-vs-dpdp-act)
+- [When the 2011 sensitive-data rules end, Taxmann](https://www.taxmann.com/post/blog/spdi-rules-vs-dpdp-act)
 - Child-safety order of 15-10-2026: [judgment copy](https://www.advocatekhoj.com/library/judgments/index.php?go=2026%2Foctober%2Fin-the-matter-of-just-rights-for-children-alliance-vs-s-harish-65), [LiveLaw report](https://www.livelaw.in/supreme-court/supreme-court-directs-union-to-create-national-database-on-child-sexual-exploitation-abuse-materials-cseam-for-removal-across-platforms-555162) and [Legal Republic summary](https://www.legalrepublic.in/supreme-court/supreme-court-cseam-national-hash-database-platforms-directions-just-rights-for-children/)
 - [Telecom Cyber Security Rules, AZB](https://www.azbpartners.com/bank/telecommunications-telecom-cyber-security-amendment-rules-2025-notified/), [SIM-binding directions, MediaNama](https://www.medianama.com/2025/11/223-dot-sim-binding-directions-to-whatsapp-and-telegram/) and [phased change, Voice&Data](https://www.voicendata.com/policy/india-relaxes-mandatory-sim-binding-rules-for-messaging-apps-12897375)
 - [Listing details for packaged goods, Khaitan & Co copy of the Rules](https://www.khaitanco.com/sites/default/files/2026-03/Legal%20Metrology%20%28Packaged%20Commodities%29%20Rules%202011.pdf) and [new date of the origin filter, copy of G.S.R. 312(E)](https://worldtradescanner.com/DCA%20Notification%20GSR%20312(E)%20dated%2027%20April,%202026.htm)
 - [Toys without BIS mark, SCC Online](https://www.scconline.com/blog/post/2026/06/24/ccpa-action-snapdeal-non-bis-certified-toys/) and [online pharmacies, TLH](https://tlh.law/insights/navigating-the-future-of-e-pharmacies-balancing-accessibility-and-regulation-in-india)
-- [GST on services to other States, copy of Notification 10/2017](https://taxindiaonline.com/RC2/pdfnoti/gst/igst_rule/2017/igst_rule_10.pdf) and [GST Bills, Business Today](https://www.businesstoday.in/latest/economy/story/new-gst-laws-10-key-changes-for-small-businesses-traders-and-exporters-575633-2026-12-24)
+- [GST Bills, Business Today](https://www.businesstoday.in/latest/economy/story/new-gst-laws-10-key-changes-for-small-businesses-traders-and-exporters-575633-2026-12-24)
 - Gig workers: [Taxmann](https://www.taxmann.com/post/blog/analysis-aggregator-obligations-code-on-social-security) and [SNS](https://snsco.in/blog/gig-platform-worker-rights-social-security-code-guide.html)
 - [EU AI Act article 50, Baker Botts](https://www.bakerbotts.com/thought-leadership/publications/2026/september/eu-ai-act-article-50-transparency-obligations-go-live) and [COPPA date, Hunton](https://www.hunton.com/privacy-and-cybersecurity-law-blog/coppa-rule-amendment-compliance-deadline-approaches)
-- [IT Act 2000, PRS copy](https://PRSINDIA.org/files/bills_acts/bills_parliament/2021/IT%20Act,%202000.pdf)
+- [Start date of the 2026 change to Legal Metrology penalties, Complinity](https://complinity.com/legal-update/enforcement-of-amendments-to-the-legal-metrology-act-under-jan-vishwas-act-effective-from-may-1-2026-23867/)
 - [Accounting edit log, ICAI](https://cajournal.icai.org/article-details/audit-trail-requirements-responsibilities) and [GSTIN display, ClearTax](https://cleartax.in/s/display-gst-registration-certificate-gstin)
 - [Financial registrations, Chambers](https://chambers.com/practice-guides/guides/financial-services-regulation-2026/india/law-and-practice)
 - [Trade Marks Act s.107, King Stubb & Kasiva](https://ksandk.com/intellectual-property-rights/jan-vishwas-act-ip-penalties/) and [TaxClue](https://www.taxclue.in/blog/section-106-109-trade-marks-act-1999-omitted-offences-and-falsely-representing-a-mark-as-registered/)
